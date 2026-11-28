@@ -180,11 +180,30 @@ h1 em { white-space: nowrap; }
   .footer-locations { grid-template-columns: 1fr; gap: 0; margin-top: .2rem; }
   .footer-top h2 span { display: block; margin: .2rem 0 0; }
   h1 { font-size: clamp(3.35rem, 13.3vw, 6.2rem); }
-  .hero { min-height: 91svh; }
-  .frame img { object-position: 58% center; }
+  .hero { min-height: clamp(26rem, 67svh, 39rem); }
+  .hero-copy {
+    padding-top: calc(var(--top-bar) + 1rem);
+    padding-bottom: clamp(1.65rem, 4svh, 2.5rem);
+  }
+  .hero-copy h1 { margin: .7rem 0 1.25rem; }
+  .frame img { object-position: 55% 49%; }
+  .frame::after {
+    background:
+      linear-gradient(0deg, #1e0e0aef, #1e0e0a80 34%, transparent 71%),
+      linear-gradient(90deg, #180c0840, transparent);
+  }
+  .slogan { min-height: 0; padding-block: 3.3rem; }
+  .slogan h2 { font-size: clamp(3.25rem, 16vw, 6.25rem); }
+  .slogan-note { margin-top: 1.1rem; line-height: 1.4; }
+  .menu { padding-block: 2.4rem; }
+  .menu h2 { font-size: clamp(2.7rem, 11vw, 4rem); }
+  .menu .section-head { gap: .6rem; }
+  .menu .section-head .kicker { margin-bottom: .65rem; }
+  .menu .filters { gap: .4rem; margin: 1rem 0 .65rem; }
+  .menu .filters button { padding: .45rem .62rem; font-size: .9rem; }
   .section-head { align-items: flex-start; flex-direction: column; gap: 1.1rem; }
   .receipt { grid-template-columns: 1fr; }
-  .receipt li { min-height: 4.9rem; }
+  .receipt li { min-height: 3.65rem; padding: .72rem .85rem; }
 }
 @media (max-width: 460px) {
   .brand.has-logo .brand-title { display: none; }
@@ -363,10 +382,12 @@ h1 em { white-space: nowrap; }
 }
 .milk-track.is-animated .slogan-copy { position: relative; z-index: 2; }
 @media (max-width: 740px) {
-  .milk-track.is-animated .slogan h2 { font-size: clamp(3.3rem, 17vw, 6.8rem); }
-  .milk-track.is-animated .slogan-note { line-height: 1.45; }
-  .is-animated .menu { padding-block: calc(var(--top-bar) + 1rem) clamp(3.2rem, 9svh, 5rem); }
-  .is-animated .receipt li { min-height: 4.05rem; padding-block: .78rem; }
+  .milk-track { --milk-scroll-length: 1.05; }
+  .milk-track.is-animated .slogan {
+    align-items: start;
+    padding-top: clamp(calc(var(--top-bar) + 1.25rem), 16svh, 8rem);
+  }
+  .is-animated .menu { padding-block: calc(var(--top-bar) + 1rem) 2.1rem; }
 }
 
 .milk-track:not(.is-animated) .menu-anchor,

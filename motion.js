@@ -150,7 +150,8 @@
     }
     const height = document.documentElement.clientHeight;
     viewHeight = height;
-    milkHold = Math.round(height * 1.35);
+    const milkScrollLength = parseFloat(getComputedStyle(milk).getPropertyValue('--milk-scroll-length')) || 1.35;
+    milkHold = Math.round(height * milkScrollLength);
     milk.style.setProperty('--milk-view', `${height}px`);
     milk.style.setProperty('--milk-hold', `${milkHold}px`);
     milk.classList.add('is-animated');
