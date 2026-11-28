@@ -21,6 +21,8 @@
   }
 
 
+  const hero = document.querySelector('.hero');
+  const phoneLayout = window.matchMedia('(max-width: 740px)');
   const milk = document.querySelector('.milk-track');
   const milkStage = milk.querySelector('.milk-stage');
   const menu = milk.querySelector('[data-menu]');
@@ -148,7 +150,10 @@
       stage.insertBefore(anchor, reviewsPanel);
       return;
     }
-    const height = document.documentElement.clientHeight;
+    const layoutHeight = document.documentElement.clientHeight;
+    const height = phoneLayout.matches
+      ? parseFloat(getComputedStyle(hero).minHeight) || layoutHeight
+      : layoutHeight;
     viewHeight = height;
     const milkScrollLength = parseFloat(getComputedStyle(milk).getPropertyValue('--milk-scroll-length')) || 1.35;
     milkHold = Math.round(height * milkScrollLength);
@@ -204,7 +209,11 @@
   }
 
   measure();
-  if ('ResizeObserver' in window) new ResizeObserver(measure).observe(menu);
+  if ('ResizeObserver' in window) {
+    const observer = new ResizeObserver(measure);
+    observer.observe(menu);
+    if (phoneLayout.matches) observer.observe(hero);
+  }
   window.addEventListener('resize', measure);
   window.addEventListener('scroll', queuePaint, { passive: true });
   motion.addEventListener('change', measure);

@@ -180,7 +180,10 @@ h1 em { white-space: nowrap; }
   .footer-locations { grid-template-columns: 1fr; gap: 0; margin-top: .2rem; }
   .footer-top h2 span { display: block; margin: .2rem 0 0; }
   h1 { font-size: clamp(3.35rem, 13.3vw, 6.2rem); }
-  .hero { min-height: clamp(26rem, 67svh, 39rem); }
+  .hero, .slogan, .menu, .reviews {
+    min-height: 100svh;
+    min-height: 100dvh;
+  }
   .hero-copy {
     padding-top: calc(var(--top-bar) + 1rem);
     padding-bottom: clamp(1.65rem, 4svh, 2.5rem);
@@ -192,7 +195,7 @@ h1 em { white-space: nowrap; }
       linear-gradient(0deg, #1e0e0aef, #1e0e0a80 34%, transparent 71%),
       linear-gradient(90deg, #180c0840, transparent);
   }
-  .slogan { min-height: 0; padding-block: 3.3rem; }
+  .slogan { padding-block: clamp(1.75rem, 5dvh, 3.5rem); }
   .slogan h2 { font-size: clamp(3.25rem, 16vw, 6.25rem); }
   .slogan-note { margin-top: 1.1rem; line-height: 1.4; }
   .menu { padding-block: 2.4rem; }
@@ -384,8 +387,8 @@ h1 em { white-space: nowrap; }
 @media (max-width: 740px) {
   .milk-track { --milk-scroll-length: 1.05; }
   .milk-track.is-animated .slogan {
-    align-items: start;
-    padding-top: clamp(calc(var(--top-bar) + 1.25rem), 16svh, 8rem);
+    align-items: center;
+    padding-block: clamp(1.75rem, 5dvh, 3.5rem);
   }
   .is-animated .menu { padding-block: calc(var(--top-bar) + 1rem) 2.1rem; }
 }
