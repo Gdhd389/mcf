@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' https://avatars.mds.yandex.net; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#251513">
+  <title>Макс Кофе Хаус · Ростов-на-Дону</title>
+  <meta name="description" content="«Макс Кофе Хаус» в Ростове-на-Дону. Меню, фотографии, отзывы и адреса кофеен.">
+  <link rel="stylesheet" href="style.css">
+  <script src="coffee-pour.js" defer></script>
+  <script src="motion.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">К содержанию</a>
+  <header class="header">
+    <a class="brand" href="#top" aria-label="Макс Кофе Хаус, наверх">
+      <img class="brand-mark" src="https://avatars.mds.yandex.net/get-maps-adv-crm/3713455/2a000001892b88b32d0d4460648bfaa6e1d1/landing_logo" alt="" width="44" height="44">
+      <span class="brand-title">Макс <small>Кофе Хаус</small></span>
+    </a>
+    <nav aria-label="Навигация">
+      <a href="#menu">Меню</a>
+      <a href="#reviews">Отзывы</a>
+      <a class="nav-visit" href="#visit">Как найти</a>
+    </nav>
+  </header>
+  <main id="main">
+    <section id="top" class="hero" aria-labelledby="title">
+      <figure class="frame">
+        <img src="https://avatars.mds.yandex.net/get-maps-adv-crm/3888992/2a000001892b88936c7798d0979bde9cfd81/landing_background" fetchpriority="high" alt="Фотография кофейни Макс Кофе Хаус">
+      </figure>
+      <div class="hero-copy shell">
+        <p>Ростов-на-Дону</p>
+        <h1 id="title">Макс<br><em>Кофе Хаус</em></h1>
+        <a class="button primary" href="#menu">Смотреть меню</a>
+      </div>
+    </section>
+    <div class="spill-track">
+      <div class="spill-stage">
+        <div class="milk-track">
+          <div class="milk-stage">
+            <div class="milk-flow" aria-hidden="true"></div>
+            <section class="slogan stage" aria-labelledby="slogan">
+              <div class="orbit" aria-hidden="true"></div>
+              <div class="shell slogan-copy">
+                <h2 id="slogan">Пауза.<br><em>И кофе.</em></h2>
+                <p class="slogan-note">Завтраки · Кофе с собой · Можно с собакой</p>
+              </div>
+            </section>
+            <div id="menu" class="menu-anchor" aria-hidden="true"></div>
+            <section class="menu stage" aria-labelledby="menu-title" data-menu>
+              <div class="shell">
+                <div class="section-head">
+                  <div><p class="kicker">Макс Кофе Хаус</p><h2 id="menu-title">Меню</h2></div>
+                  <p>Актуальные цены уточняйте при заказе.</p>
+                </div>
+                <div class="filters" role="group" aria-label="Категории меню">
+                  <button type="button" data-filter="all" aria-pressed="true">Все</button>
+                  <button type="button" data-filter="coffee" aria-pressed="false">Кофе</button>
+                  <button type="button" data-filter="bakery" aria-pressed="false">Завтраки и выпечка</button>
+                  <button type="button" data-filter="dessert" aria-pressed="false">Десерты</button>
+                </div>
+                <ul class="receipt">
+                  <li data-category="coffee"><span><small>Кофе</small>Капучино</span></li>
+                  <li data-category="coffee"><span><small>Кофе</small>Латте</span><strong>220 ₽</strong></li>
+                  <li data-category="coffee"><span><small>Кофе</small>Раф</span><strong>260 ₽</strong></li>
+                  <li data-category="coffee"><span><small>Кофе</small>Американо</span><strong>180 ₽</strong></li>
+                  <li data-category="bakery"><span><small>Завтраки и выпечка</small>Сырники</span><strong>180 ₽</strong></li>
+                  <li data-category="bakery"><span><small>Завтраки и выпечка</small>Круассан с шоколадом</span><strong>160 ₽</strong></li>
+                  <li data-category="bakery"><span><small>Завтраки и выпечка</small>Круассан с сыром</span><strong>160 ₽</strong></li>
+                  <li data-category="dessert"><span><small>Десерты</small>Тарталетка ягодная</span><strong>295 ₽</strong></li>
+                  <li data-category="dessert"><span><small>Десерты</small>Торт три шоколада</span><strong>295 ₽</strong></li>
+                  <li data-category="dessert"><span><small>Десерты</small>Брусничный торт</span><strong>295 ₽</strong></li>
+                </ul>
+              </div>
+            </section>
+          </div>
+        </div>
+        <div class="spill-fx" aria-hidden="true">
+          <canvas class="pour-canvas"></canvas>
+        </div>
+        <div id="reviews" class="reviews-anchor" aria-hidden="true"></div>
+        <section class="reviews stage" aria-labelledby="reviews-title">
+          <div class="shell">
+            <div>
+              <p class="kicker review-rating">Яндекс Карты <span aria-label="Рейтинг кофейни 5,0 из 5">★ 5,0</span></p>
+              <h2 id="reviews-title">Отзывы<br> <em>гостей</em></h2>
+            </div>
+            <div class="quotes">
+              <a class="review-card" href="https://yandex.com/maps/org/maks_kofe_khaus/220995056776/reviews/#:~:text=%D0%92%D0%BD%D1%83%D1%82%D1%80%D0%B8%20%D1%83%D1%8E%D1%82%D0%BD%D0%B0%D1%8F%20%D0%B8%20%D1%82%D1%91%D0%BF%D0%BB%D0%B0%D1%8F%20%D0%B0%D1%82%D0%BC%D0%BE%D1%81%D1%84%D0%B5%D1%80%D0%B0" target="_blank" rel="noopener">
+                <blockquote>«Оказались в Ростове на Дону проездом и не смогли пройти мимо вывески с ретривером. Внутри уютная и тёплая атмосфера.»</blockquote>
+                <span class="review-author">Валерия</span>
+              </a>
+              <a class="review-card" href="https://yandex.com/maps/org/maks_kofe_khaus/220995056776/reviews/#:~:text=%D0%BD%D0%B5%D0%B2%D0%B5%D1%80%D0%BE%D1%8F%D1%82%D0%BD%D0%BE%20%D1%83%D1%8E%D1%82%D0%BD%D0%B0%D1%8F%20%D0%BA%D0%BE%D1%84%D0%B5%D0%B9%D0%BD%D1%8F%20%D1%81%20%D1%82%D1%91%D0%BF%D0%BB%D0%BE%D0%B9%20%D0%B0%D1%82%D0%BC%D0%BE%D1%81%D1%84%D0%B5%D1%80%D0%BE%D0%B9" target="_blank" rel="noopener">
+                <blockquote>«Это невероятно уютная кофейня с тёплой атмосферой.»</blockquote>
+                <span class="review-author">Кристина Шенгенам</span>
+              </a>
+              <a class="review-card" href="https://yandex.com/maps/org/maks_kofe_khaus/220995056776/reviews/#:~:text=%D0%BE%D1%81%D0%BE%D0%B1%D0%B5%D0%BD%D0%BD%D0%BE%20%D0%BA%D0%BE%D0%B3%D0%B4%D0%B0%20%D0%B5%D1%81%D1%82%D1%8C%20%D0%B2%D0%BE%D0%B7%D0%BC%D0%BE%D0%B6%D0%BD%D0%BE%D1%81%D1%82%D1%8C%20%D0%B2%D1%81%D1%82%D1%80%D0%B5%D1%82%D0%B8%D1%82%D1%8C%20%D0%9C%D0%B0%D0%BA%D1%81%D0%B0" target="_blank" rel="noopener">
+                <blockquote>«Замечательное место, очень нравится атмосфера, особенно когда есть возможность встретить Макса 🤍»</blockquote>
+                <span class="review-author">Алина Р.</span>
+              </a>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+  <footer id="visit" class="footer" aria-labelledby="locations-title">
+    <div class="shell">
+      <div class="footer-top">
+        <h2 id="locations-title">Наши кофейни <span>Ростов-на-Дону</span></h2>
+        <a class="footer-back" href="#top">Наверх</a>
+      </div>
+      <ul class="footer-locations">
+        <li><a href="https://yandex.com/maps/org/maks_kofe_khaus/220995056776/">ул. Максима Горького, 92</a></li>
+        <li><a href="https://yandex.com/maps/org/max_coffee_house/13305715740/?ll=39.702445%2C47.224312&amp;z=17.58">пер. Островского, 81А/73</a></li>
+        <li><a href="https://yandex.com/maps/org/maks_kofe_khaus/229930676744/?indoorLevel=1&amp;ll=39.725443%2C47.234708&amp;z=17.58">ул. Малюгиной, 232</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>
